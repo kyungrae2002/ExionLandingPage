@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXION - 감각을 경험으로, 경험을 예술로.</title>
+    <link rel="stylesheet" href="./css/logo_style.css"> 
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav id = "mobile-menu">
+            <ul>
+                <li><a href="./about.html">ABOUT</a></li>
+                <li><a href="./project.html">PROJECT</a></li>
+                <li><a href="./technology.html">TECHNOLOGY</a></li>
+                <li><a href="./contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger-menu" id="hamburger-button">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <nav class="desktop-menu">
+            <ul>
+                <li><a href="./about.html">ABOUT</a></li>
+                <li><a href="./project.html">PROJECT</a></li>
+                <li><a href="./technology.html">TECHNOLOGY</a></li>
+                <li><a href="./contact.html">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div class="logo">
+            <a href="./index.html"><img src="exion_logo.png" alt="EXION 로고"></a>
+        </div>
+    </header>
+
+    <main>
+        <div class="image-overlay-container">
+            <video autoplay loop muted playsinline>
+                <source src="video_to_play.mp4" type="video/mp4">
+            </video>
+            <div class="overlay-text">
+                <h1 class="slogan">"감각을 경험으로, 경험을 예술로"</h1>
+                <p class="description">
+                    엑시온(EXION)은 최첨단 기술과 창의적인 아이디어를 결합하여<br>
+                    지금까지 없던 새로운 사용자 경험을 만들어가는 기업입니다.<br>
+                    기술의 한계를 넘어 상상을 현실로 구현하는 것, 그것이 바로 우리가 존재하는 이유입니다.
+                </p>
+            </div>
+        </div>
+        </main>
+
+    <footer>
+        <div class="footer-top">
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/exion.studio?igsh=MTh4cDdkdnZudXpxbg%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank"><i class="fa-solid fa-blog"></i></a>
+            </div>
+        </div>
+        <div class = "footer-top-text">    
+            <nav class="footer-nav">
+                <ul>
+                    <li><a href="./about.html">ABOUT</a></li>
+                    <li><a href="./project.html">PROJECT</a></li>
+                    <li><a href="./technology.html">TECHNOLOGY</a></li>
+                    <li><a href="./contact.html">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="contact-info">
+            <p>경기도 용인시 기흥구 서천동 12, B125</p>
+            <p><a href="mailto:khu.exion@gmail.com" style="color: #a0a0a0; text-decoration: none;">khu.exion@gmail.com</a></p>
+        </div>
+        <div class="copyright">
+            Copyright ⓒ 2025 EXION. All rights reserved.
+        </div>
+    </footer>
+    
+    <script>
+        // 1. 필요한 HTML 요소들을 가져온다.
+        const hamburgerButton = document.getElementById("hamburger-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        // 2. 햄버거 버튼에 'click' 이벤트 리스너를 추가한다.
+        hamburgerButton.addEventListener("click", () => {
+            // 3. 모바일 메뉴에 'is-active' 클래스를 토글(toggle)한다.
+            //    (클래스가 없으면 추가하고, 있으면 제거한다)
+            mobileMenu.classList.toggle("is-active");
+        });
+    </script>
+    <script src="./js/logo_script.js"></script>
+</body>
+</html>
